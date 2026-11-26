@@ -1,0 +1,10 @@
+{
+  "name": "FoodVision AI",
+  "description": "AI-powered food identifier with fresh vs spoiled detection, macro calculator, health recommendation engine, and recipe generator for global, Indian, and dessert dishes.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
